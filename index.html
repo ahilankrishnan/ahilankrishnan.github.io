@@ -6,23 +6,22 @@
   <title>Ahilan Anantha Krishnan</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Spectral:wght@500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet" />
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
     :root {
       --paper:   #FFFFFF;
-      --tint:    #F6F8F8;
-      --ink:     #11181F;
-      --body:    #39434D;
-      --muted:   #6B7681;
-      --rule:    #E2E7EA;
-      --accent:  #0F5C52;
-      --accent-soft: rgba(15, 92, 82, 0.07);
+      --tint:    #F5F5F5;
+      --ink:     #212121;
+      --body:    #212121;
+      --muted:   #616161;
+      --rule:    #E0E0E0;
+      --accent:  #D32F2F;
+      --accent-soft: rgba(211, 47, 47, 0.07);
+      --shadow: 0 2px 4px 0 rgba(0,0,0,.14), 0 4px 5px 0 rgba(0,0,0,.12), 0 1px 10px 0 rgba(0,0,0,.2);
 
-      --sans: 'IBM Plex Sans', system-ui, sans-serif;
-      --mono: 'IBM Plex Mono', ui-monospace, monospace;
-      --serif: 'Spectral', Georgia, serif;
+      --sans: 'Lato', 'Helvetica Neue', Helvetica, Arial, sans-serif;
     }
 
     html { font-size: 16px; scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
@@ -32,30 +31,19 @@
       color: var(--body);
       font-family: var(--sans);
       font-weight: 400;
-      line-height: 1.7;
+      line-height: 1.5;
       -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
     }
 
     .wrapper {
-      max-width: 760px;
+      max-width: 752px;
       margin: 0 auto;
-      padding: 4.5rem 2rem 6rem;
+      padding: 1rem 1.5rem 5rem;
     }
-
-    @keyframes rise {
-      from { opacity: 0; transform: translateY(10px); }
-      to   { opacity: 1; transform: none; }
-    }
-    .wrapper > * { animation: rise 0.45s ease both; }
-    .wrapper > *:nth-child(2) { animation-delay: 0.06s; }
-    .wrapper > *:nth-child(3) { animation-delay: 0.12s; }
-    .wrapper > *:nth-child(4) { animation-delay: 0.18s; }
-    .wrapper > *:nth-child(5) { animation-delay: 0.24s; }
-    .wrapper > *:nth-child(6) { animation-delay: 0.30s; }
 
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
-      .wrapper > * { animation: none; }
       * { transition: none !important; }
     }
 
@@ -65,111 +53,127 @@
       border-radius: 2px;
     }
 
-    /* ── Masthead ── */
+    /* ── Banner masthead ── */
     header {
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 2rem;
-      padding-bottom: 2.5rem;
-      border-bottom: 1px solid var(--rule);
+      background: linear-gradient(180deg, #5c6166 0%, #3a3d40 60%, #212121 100%);
+      color: #fff;
+      text-align: center;
+      padding: 4rem 1.5rem 4.25rem;
+    }
+
+    .photo, .monogram {
+      width: 200px;
+      height: 200px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      box-shadow: var(--shadow);
+      margin: 0 auto 1.5rem;
+    }
+    .photo { display: block; object-fit: cover; object-position: 50% 20%; }
+    .monogram {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      background: #757575;
+      font-size: 3rem;
+      font-weight: 700;
+      color: #fff;
     }
 
     h1 {
-      font-family: var(--serif);
-      font-size: clamp(1.9rem, 5vw, 2.35rem);
-      font-weight: 600;
-      line-height: 1.15;
+      font-size: clamp(2.1rem, 6vw, 3rem);
+      font-weight: 700;
+      line-height: 1.2;
       letter-spacing: -0.02em;
-      color: var(--ink);
+      color: #fff;
     }
 
     .role {
-      font-family: var(--mono);
-      font-size: 0.75rem;
-      line-height: 1.6;
-      color: var(--muted);
-      margin-top: 0.7rem;
-      max-width: 30rem;
+      font-size: 1.05rem;
+      line-height: 1.5;
+      color: rgba(255,255,255,0.88);
+      margin: 0.6rem auto 0;
+      max-width: 34rem;
     }
 
     .links-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.4rem;
+      justify-content: center;
+      gap: 0.6rem;
       margin-top: 1.4rem;
     }
-
     .links-row a {
-      font-family: var(--mono);
-      font-size: 0.72rem;
-      color: var(--accent);
+      font-size: 0.95rem;
+      color: var(--ink);
+      background: #fff;
       text-decoration: none;
-      padding: 4px 11px;
-      border: 1px solid var(--rule);
-      border-radius: 3px;
-      transition: background 0.15s, border-color 0.15s;
+      padding: 0.45rem 1.1rem;
+      border-radius: 999px;
+      box-shadow: var(--shadow);
+      transition: background 0.15s;
     }
-    .links-row a:hover { background: var(--accent-soft); border-color: rgba(15,92,82,0.3); }
+    .links-row a:hover { background: #ececec; }
 
-    .photo, .monogram {
-      width: 96px;
-      height: 96px;
-      border-radius: 4px;
-      flex-shrink: 0;
-    }
-    .photo { object-fit: cover; border: 1px solid var(--rule); }
-    .monogram {
-      display: none;
-      align-items: center;
+    /* ── Floating pill navigation ── */
+    .navwrap {
+      position: sticky;
+      top: 0.75rem;
+      z-index: 10;
+      display: flex;
       justify-content: center;
-      background: var(--tint);
-      border: 1px solid var(--rule);
-      font-family: var(--serif);
-      font-size: 1.5rem;
-      color: var(--muted);
-      letter-spacing: 0.02em;
+      margin-top: -1.45rem;
+      padding: 0 1rem;
     }
+    .navpill {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      background: #fff;
+      border-radius: 22px;
+      box-shadow: var(--shadow);
+      padding: 0 0.75rem;
+    }
+    .navpill a {
+      font-size: 1.125rem;
+      line-height: 1.5rem;
+      color: var(--ink);
+      text-decoration: none;
+      padding: 0.6rem 0.6rem;
+    }
+    .navpill a:hover { color: var(--accent); }
 
     /* ── Sections ── */
-    section { margin-top: 3.25rem; }
+    section { margin-top: 3rem; scroll-margin-top: 5rem; }
 
-    .eyebrow {
-      display: flex;
-      align-items: center;
-      gap: 0.9rem;
-      margin-bottom: 1.4rem;
-    }
+    .eyebrow { margin-bottom: 1.25rem; }
     .eyebrow h2 {
-      font-family: var(--mono);
-      font-size: 0.68rem;
-      font-weight: 500;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--accent);
-      white-space: nowrap;
-    }
-    .eyebrow::after {
-      content: "";
-      flex: 1;
-      height: 1px;
-      background: var(--rule);
+      font-size: 2.25rem;
+      font-weight: 700;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+      color: var(--ink);
     }
 
-    p { font-size: 0.95rem; margin-bottom: 0.9rem; }
+    p { font-size: 1rem; margin-bottom: 1rem; }
     p:last-child { margin-bottom: 0; }
-    #about p { max-width: 60ch; }
 
-    a.inline {
+    a.inline,
+    .figure figcaption a,
+    .meta a,
+    .contact-value a {
       color: var(--accent);
-      text-decoration: none;
-      border-bottom: 1px solid rgba(15,92,82,0.35);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 2px;
     }
-    a.inline:hover { border-bottom-color: var(--accent); }
+    a.inline:hover,
+    .figure figcaption a:hover,
+    .meta a:hover,
+    .contact-value a:hover { text-decoration-thickness: 2px; }
 
     .note {
-      font-family: var(--mono);
-      font-size: 0.7rem;
+      font-size: 0.9rem;
       color: var(--muted);
       margin-bottom: 1.2rem;
     }
@@ -179,79 +183,61 @@
       display: block;
       width: 100%;
       height: auto;
-      border: 1px solid var(--rule);
-      border-radius: 4px;
+      border-radius: 6px;
     }
-    .figure + .figure { margin-top: 2.4rem; }
+    .figure + .figure { margin-top: 2.5rem; }
     .figure figcaption {
-      font-size: 0.85rem;
-      line-height: 1.6;
-      color: var(--muted);
-      margin-top: 0.8rem;
+      font-size: 1rem;
+      line-height: 1.5;
+      color: var(--body);
+      margin-top: 0.9rem;
     }
-    .figure figcaption a {
-      color: var(--accent);
-      text-decoration: none;
-      border-bottom: 1px solid rgba(15,92,82,0.35);
-    }
-    .figure figcaption a:hover { border-bottom-color: var(--accent); }
 
-    /* ── Entry list: year lives in the margin ── */
+    /* ── Entry list ── */
     .list { list-style: none; }
 
     .entry {
       display: grid;
-      grid-template-columns: 5rem 1fr;
-      gap: 1.4rem;
-      padding: 1.15rem 0;
+      grid-template-columns: 6rem 1fr;
+      gap: 1.25rem;
+      padding: 1.25rem 0;
       border-bottom: 1px solid var(--rule);
     }
+    .entry:first-child { padding-top: 0; }
     .entry:last-child { border-bottom: none; }
 
     .year {
-      font-family: var(--mono);
-      font-size: 0.72rem;
+      font-size: 0.95rem;
+      font-weight: 700;
       color: var(--muted);
-      padding-top: 0.28rem;
-      white-space: nowrap;
+      padding-top: 0.2rem;
     }
     .year.pending { color: var(--accent); }
 
     .title {
-      font-size: 0.95rem;
-      font-weight: 500;
+      font-size: 1.25rem;
+      font-weight: 700;
       color: var(--ink);
-      line-height: 1.5;
-      margin-bottom: 0.25rem;
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+      margin-bottom: 0.4rem;
     }
 
     .authors {
-      font-size: 0.85rem;
+      font-size: 1rem;
       color: var(--muted);
-      margin-bottom: 0.35rem;
+      margin-bottom: 0.4rem;
     }
-    .authors strong {
-      color: var(--body);
-      font-weight: 400;
-      text-decoration: underline;
-      text-underline-offset: 2px;
-    }
+    .authors strong { color: var(--ink); font-weight: 700; }
 
     .meta {
       display: flex;
       flex-wrap: wrap;
       align-items: baseline;
       gap: 0.3rem 1rem;
-      font-family: var(--mono);
-      font-size: 0.72rem;
+      font-size: 0.95rem;
       color: var(--muted);
     }
-    .meta a {
-      color: var(--accent);
-      text-decoration: none;
-      transition: opacity 0.15s;
-    }
-    .meta a:hover { opacity: 0.7; }
 
     /* ── Contact ── */
     .contact-grid {
@@ -260,49 +246,57 @@
       gap: 1.5rem 2rem;
     }
     .contact-item { display: flex; flex-direction: column; gap: 2px; }
-    .contact-label {
-      font-family: var(--mono);
-      font-size: 0.65rem;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: var(--muted);
-    }
-    .contact-value { font-size: 0.88rem; }
-    .contact-value a { color: var(--accent); text-decoration: none; }
-    .contact-value a:hover { text-decoration: underline; }
+    .contact-label { font-size: 1.25rem; font-weight: 700; letter-spacing: -0.01em; color: var(--ink); }
+    .contact-value { font-size: 1rem; }
 
     footer {
-      margin-top: 4.5rem;
-      padding-top: 1.4rem;
+      margin-top: 4rem;
+      padding-top: 1.5rem;
       border-top: 1px solid var(--rule);
-      font-family: var(--mono);
-      font-size: 0.68rem;
+      font-size: 0.95rem;
+      text-align: center;
       color: var(--muted);
     }
 
     /* ── Responsive ── */
     @media (max-width: 560px) {
-      .wrapper { padding: 2.75rem 1.25rem 4rem; }
-      header { flex-direction: column-reverse; align-items: flex-start; gap: 1.25rem; }
-      .entry { grid-template-columns: 1fr; gap: 0.4rem; }
-      .year { padding-top: 0; order: -1; }
+      header { padding: 2.75rem 1.25rem 3.5rem; }
+      .photo, .monogram { width: 160px; height: 160px; }
+      .wrapper { padding: 0.5rem 1.25rem 4rem; }
+      .navpill { padding: 0 0.5rem; }
+      .navpill a { font-size: 0.9rem; padding: 0.55rem 0.38rem; }
+      .eyebrow h2 { font-size: 1.85rem; }
+      .entry { grid-template-columns: 1fr; gap: 0.3rem; }
+      .year { padding-top: 0; }
       .contact-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
 <body>
-  <div class="wrapper">
+  <!-- MASTHEAD -->
+  <header>
+    <img src="photo.jpg" alt="Ahilan Anantha Krishnan" class="photo" width="200" height="200"
+         onerror="this.style.display='none';document.getElementById('monogram').style.display='flex';" />
+    <div class="monogram" id="monogram" aria-hidden="true">AAK</div>
+    <h1>Ahilan Anantha Krishnan</h1>
+    <p class="role">Postdoctoral Researcher — Aerospace &amp; Mechanical Engineering, University of Notre Dame</p>
+    <div class="links-row">
+      <a href="https://scholar.google.com/citations?hl=en&amp;user=DcTOMvkAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Google Scholar ↗</a>
+      <a href="mailto:aanantha@nd.edu">Email</a>
+    </div>
+  </header>
 
-    <!-- MASTHEAD -->
-    <header>
-      <div>
-        <h1>Ahilan Anantha Krishnan</h1>
-        <p class="role">Postdoctoral Researcher — Aerospace &amp; Mechanical Engineering, University of Notre Dame</p>
-      </div>
-      <img src="photo.jpg" alt="Ahilan Anantha Krishnan" class="photo"
-           onerror="this.style.display='none';document.getElementById('monogram').style.display='flex';" />
-      <div class="monogram" id="monogram" aria-hidden="true">AAK</div>
-    </header>
+  <div class="navwrap">
+    <nav class="navpill" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#research">Research</a>
+      <a href="#publications">Publications</a>
+      <a href="#patents">Patents</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+
+  <div class="wrapper">
 
     <!-- ABOUT -->
     <section id="about">
@@ -319,9 +313,6 @@
         developed patient-specific soft tissue models for surgical planning, and previously worked in
         product design at Microsoft.
       </p>
-      <div class="links-row">
-        <a href="https://scholar.google.com/citations?hl=en&amp;user=DcTOMvkAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" target="_blank" rel="noopener">Google Scholar ↗</a>
-      </div>
     </section>
 
     <!-- RESEARCH -->
